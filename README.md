@@ -21,7 +21,7 @@ An end-to-end data analytics project using Microsoft Excel to clean, validate, a
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project explores retail sales performance through an end-to-end data analytics workflow using **Microsoft Excel**.
 
@@ -38,7 +38,7 @@ The primary focus is on understanding revenue distribution, product category per
 
 ---
 
-## 🎯 Business Objectives
+## Business Objectives
 
 - Identify the highest and lowest revenue-generating product categories.
 - Evaluate overall sales performance using key business metrics.
@@ -50,7 +50,7 @@ The primary focus is on understanding revenue distribution, product category per
 
 ---
 
-## 📊 Key Results
+## Key Results
 
 <div align="center">
 
@@ -71,7 +71,7 @@ The primary focus is on understanding revenue distribution, product category per
 
 ---
 
-## 🗂️ Dataset Information
+## Dataset Information
 
 The dataset, `retail_sales_dataset.csv`, contains **1,000 retail sales transactions** across three product categories: Electronics, Clothing, and Beauty.
 
@@ -91,7 +91,7 @@ The dataset, `retail_sales_dataset.csv`, contains **1,000 retail sales transacti
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool / Technique | Application |
 |---|---|
@@ -110,7 +110,7 @@ The dataset, `retail_sales_dataset.csv`, contains **1,000 retail sales transacti
 
 ---
 
-## 🔄 Analysis Methodology
+## Analysis Methodology
 
 ```mermaid
 flowchart TD
@@ -126,7 +126,7 @@ flowchart TD
 
 ---
 
-## 🧹 Data Cleaning & Preparation
+## Data Cleaning & Preparation
 
 The raw dataset was transformed into a structured and analysis-ready Excel table.
 
@@ -153,7 +153,7 @@ This calculated field was used to independently verify the accuracy of recorded 
 
 ---
 
-## ✅ Data Quality Validation
+## Data Quality Validation
 
 A dedicated **Data Quality Check** worksheet was created to evaluate dataset completeness, uniqueness, and consistency.
 
@@ -176,7 +176,7 @@ The validation process confirmed that all recorded transaction amounts matched t
 
 ---
 
-## 📈 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 ### 1. Revenue by Product Category
 
@@ -223,7 +223,7 @@ The Senior Adult segment contributed the largest share of revenue among the defi
 
 ---
 
-## 📊 Visualizations
+## Visualizations
 
 Native Excel charts were developed to communicate sales performance and customer purchasing patterns.
 
@@ -259,7 +259,7 @@ This visualization illustrates the revenue distribution between male and female 
 
 ---
 
-## 🔍 Sorting & Filtering
+## Sorting & Filtering
 
 Sorting and filtering techniques were applied to investigate specific business questions and transaction-level patterns.
 
@@ -274,7 +274,7 @@ These operations enabled targeted exploration of the dataset without modifying t
 
 ---
 
-## 💡 Business Insights
+## Business Insights
 
 ### Product Category Performance
 
@@ -306,7 +306,7 @@ A total of **2,514 units** were sold, with an average of approximately **2.51 un
 
 ---
 
-## 📋 Business Recommendations
+## Business Recommendations
 
 Based on the descriptive findings, the following areas could be explored further:
 
@@ -321,7 +321,7 @@ Additional information on profit margins, operating costs, promotions, and histo
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 retail-sales-excel-analysis/
@@ -346,7 +346,7 @@ retail-sales-excel-analysis/
 
 ---
 
-## 📑 Workbook Structure
+## Workbook Structure
 
 | Worksheet | Purpose |
 |---|---|
@@ -361,7 +361,7 @@ retail-sales-excel-analysis/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -394,7 +394,7 @@ Explore the worksheets to review the complete data cleaning, validation, analysi
 
 ---
 
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 
 - Data Cleaning & Preprocessing
 - Exploratory Data Analysis (EDA)
@@ -413,7 +413,7 @@ Explore the worksheets to review the complete data cleaning, validation, analysi
 
 ---
 
-## 🔭 Future Enhancements
+## Future Enhancements
 
 - [ ] Automate data cleaning using Power Query.
 - [ ] Develop an interactive Excel dashboard with slicers.
@@ -427,7 +427,7 @@ Explore the worksheets to review the complete data cleaning, validation, analysi
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 <div align="center">
 
