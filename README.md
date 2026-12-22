@@ -1,265 +1,332 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:2196F3,100:0D47A1&height=260&section=header&text=Retail%20Sales%20Excel%20Analysis&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Week%201%20Data%20Analyst%20Internship%20Task%20•%20Logic%20Stack&descAlignY=60&descSize=20&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:2196F3,100:0D47A1&height=230&section=header&text=Retail%20Sales%20Analysis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Excel%20%7C%20Data%20Cleaning%20%7C%20Business%20Insights&descAlignY=59&descSize=19&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=750&lines=Cleaning+Real-World+Retail+Sales+Data+in+Excel;Performing+Data+Quality+Checks+%26+Validation;Building+Pivot-Style+Summaries+with+Formulas;Visualizing+Insights+with+Native+Excel+Charts;Logic+Stack+Data+Analyst+Internship+-+Week+1" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=750&lines=Transforming+Raw+Data+into+Business+Insights;Data+Cleaning+and+Quality+Validation;Exploratory+Data+Analysis+with+Excel;Sales+Performance+and+Customer+Segmentation;Data+Visualization+and+Business+Intelligence" />
 
-<br/>
+### From Raw Transactions to Actionable Business Insights
 
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](#)
-[![CSV](https://img.shields.io/badge/CSV-Dataset-blue?style=for-the-badge&logo=files&logoColor=white)](#)
-[![Data Analytics](https://img.shields.io/badge/Data%20Analytics-FF6F00?style=for-the-badge&logo=googleanalytics&logoColor=white)](#)
-[![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-4CAF50?style=for-the-badge&logo=databricks&logoColor=white)](#)
-[![Data Analysis](https://img.shields.io/badge/Data%20Analysis-2196F3?style=for-the-badge&logo=googlesheets&logoColor=white)](#)
-[![Excel Charts](https://img.shields.io/badge/Excel%20Charts-FFC107?style=for-the-badge&logo=chartdotjs&logoColor=black)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#)
+An end-to-end data analytics project using Microsoft Excel to clean, validate, analyze, and visualize retail sales data.
 
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-138D75?style=for-the-badge)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-2196F3?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-F4B400?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-8E44AD?style=for-the-badge)
+![CSV](https://img.shields.io/badge/CSV-Dataset-blue?style=for-the-badge)
 
-[![Company](https://img.shields.io/badge/Company-Logic%20Stack-d4af37?style=flat-square)](#)
-[![Role](https://img.shields.io/badge/Role-Data%20Analyst%20Intern-1a1200?style=flat-square)](#)
-[![Week](https://img.shields.io/badge/Week-1%20of%20Internship-3d2e00?style=flat-square)](#)
-[![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)](#)
-[![License](https://img.shields.io/badge/License-CPL-blue.svg?style=flat-square)](#license)
+**[Overview](#-project-overview) · [Key Results](#-key-results) · [Methodology](#-analysis-methodology) · [Visualizations](#-visualizations) · [Business Insights](#-business-insights)**
 
 </div>
 
-<br/>
-
-## 📌 About This Project
-
-This repository contains my **Week 1 Internship Task** for the **Data Analyst Internship at Logic Stack**, focused on **Retail Sales Data Cleaning & Basic Analysis using Microsoft Excel**.
-
-The goal of this task was to take a raw, real-world retail sales dataset and walk through the complete beginner-to-intermediate Excel analytics workflow — understanding the data, cleaning and formatting it, validating its quality, applying formulas, building summary tables, creating charts and translating the numbers into clear business insights.
-
-This is my **first hands-on Data Analytics project**, and it forms the foundation for the more advanced analysis work planned in the upcoming weeks of the internship.
-
-> 💼 **Internship:** Logic Stack — Data Analysis Internship (Jun 2026)
-
-> 🧩 **Task:** Week 1 — Retail Sales Data Cleaning & Basic Analysis in Excel
-
-> 🛠️ **Tool Used:** Microsoft Excel
-
-> ⏱️ **Duration:** 7 Days
-
 ---
 
-## 🎓 Internship Information
+## 📌 Project Overview
 
+This project explores retail sales performance through an end-to-end data analytics workflow using **Microsoft Excel**.
 
-| Detail | Description |
+The analysis involves transforming raw transactional data into a structured, analysis-ready dataset, performing systematic data quality checks, calculating key performance indicators (KPIs), and developing visualizations to uncover meaningful business insights.
+
+The primary focus is on understanding revenue distribution, product category performance, customer demographics, and purchasing patterns to support data-driven decision-making.
+
+| Project Details | Description |
 |---|---|
-| 🏢 **Company** | Logic Stack |
-| 👨‍💻 **Role** | Data Analyst Intern |
-| 📅 **Task** | Week 1 Assignment |
-| 🧠 **Focus Area** | Excel-based Data Cleaning & Analysis |
-| 📂 **Dataset** | Retail Sales Transactions (1,000 records) |
-
-
-Logic Stack's Data Analysis Internship is designed to build practical, job-ready data analytics skills — starting with the fundamentals of Excel before progressing into more advanced tools like SQL, Python and BI dashboards. This repository documents my **Week 1** progress and deliverables.
+| Project Type | Independent Data Analytics Project |
+| Domain | Retail & Business Analytics |
+| Primary Tool | Microsoft Excel |
+| Dataset Size | 1,000 Transactions |
+| Total Revenue Analyzed | $456,000 |
+| Techniques | Data Cleaning, EDA, Statistical Analysis, Visualization |
 
 ---
 
-## ✨ Features
+## 🎯 Business Objectives
 
-- ✅ Beginner-friendly, real-world retail dataset (1,000 transactions)
-- ✅ Full data understanding & column-level inspection
-- ✅ Cleaned and properly formatted Excel Table
-- ✅ Automated data quality validation using formulas
-- ✅ Formula-driven KPIs (no hardcoded values)
-- ✅ Category, Gender, and Age Group level breakdowns
-- ✅ Native Excel charts (Bar, Column, Pie)
-- ✅ Sorting & filtering demonstrations
-- ✅ Clear, data-backed written observations
-- ✅ Bonus: Customer Age Group segmentation
+- Identify the highest and lowest revenue-generating product categories.
+- Evaluate overall sales performance using key business metrics.
+- Analyze purchasing patterns across customer demographics.
+- Compare sales and quantity distribution across product categories.
+- Validate dataset accuracy, completeness, and consistency.
+- Translate analytical findings into meaningful business insights.
+- Develop clear and stakeholder-friendly visualizations.
 
 ---
 
-## 🎯 Project Objectives
+## 📊 Key Results
 
-The objective of this task was to build practical fluency in:
+<div align="center">
 
-1. Opening and understanding a raw dataset before analyzing it
-2. Cleaning and formatting data for readability and consistency
-3. Performing data quality checks to catch blanks, duplicates and mismatches
-4. Applying core Excel formulas (`SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `SUMIF`, `IF`)
-5. Using sorting and filtering to answer business questions
-6. Building clean, readable charts for non-technical stakeholders
-7. Writing simple, evidence-based observations rather than assumptions
+| Key Performance Indicator | Result |
+|:---|---:|
+| 💰 Total Revenue | **$456,000** |
+| 🧾 Total Transactions | **1,000** |
+| 📈 Average Transaction Value | **$456** |
+| 📦 Total Units Sold | **2,514** |
+| 🛒 Average Units per Transaction | **2.51** |
+| 🔼 Highest Transaction Value | **$2,000** |
+| 🔽 Lowest Transaction Value | **$25** |
+| 👥 Average Customer Age | **41.4 Years** |
+| 🗂️ Product Categories | **3** |
+| ✅ Transaction Amount Validation | **100%** |
+
+</div>
 
 ---
 
 ## 🗂️ Dataset Information
 
-The dataset (`retail_sales_dataset.csv`) contains **1,000 retail sales transactions** with the following columns:
+The dataset, `retail_sales_dataset.csv`, contains **1,000 retail sales transactions** across three product categories: Electronics, Clothing, and Beauty.
+
+### Data Dictionary
 
 | Column Name | Description |
-|---|---|
-| `Transaction ID` | Unique ID for each transaction |
-| `Date` | Date of the transaction |
-| `Customer ID` | Unique ID of the customer |
-| `Gender` | Gender of the customer |
-| `Age` | Age of the customer |
-| `Product Category` | Category of product purchased (Beauty, Clothing, Electronics) |
-| `Quantity` | Number of items purchased |
-| `Price per Unit` | Price of one unit |
-| `Total Amount` | Total sales amount of the transaction |
+|:---|:---|
+| `Transaction ID` | Unique identifier for each transaction |
+| `Date` | Date of purchase |
+| `Customer ID` | Unique customer identifier |
+| `Gender` | Customer gender |
+| `Age` | Customer age |
+| `Product Category` | Category of product purchased |
+| `Quantity` | Number of units purchased |
+| `Price per Unit` | Selling price of an individual unit |
+| `Total Amount` | Total revenue generated per transaction |
 
 ---
 
-## 🔄 Excel Analysis Workflow
+## 🛠️ Tools & Technologies
+
+| Tool / Technique | Application |
+|---|---|
+| Microsoft Excel | Data cleaning, analysis, and reporting |
+| Excel Tables | Structured data management |
+| Excel Formulas | KPI calculations and conditional aggregation |
+| Sorting & Filtering | Exploratory data analysis |
+| Conditional Logic | Data validation and consistency checks |
+| Excel Charts | Data visualization |
+| CSV | Raw dataset storage |
+| GitHub | Project documentation and version control |
+
+### Excel Functions Used
+
+`SUM` · `AVERAGE` · `MIN` · `MAX` · `COUNT` · `COUNTIF` · `SUMIF` · `IF`
+
+---
+
+## 🔄 Analysis Methodology
 
 ```mermaid
-flowchart LR
-    A[📥 Raw Dataset] --> B[🔍 Dataset Understanding]
-    B --> C[🧹 Data Cleaning & Formatting]
-    C --> D[✅ Data Quality Check]
-    D --> E[🧮 Basic Analysis & Formulas]
-    E --> F[🔽 Sorting & Filtering]
-    F --> G[📊 Charts & Visualization]
-    G --> H[📝 Observations & Insights]
+flowchart TD
+    A[Raw Retail Sales Dataset] --> B[Data Understanding]
+    B --> C[Data Cleaning and Formatting]
+    C --> D[Data Quality Validation]
+    D --> E[Exploratory Data Analysis]
+    E --> F[KPI Calculation]
+    F --> G[Customer and Product Segmentation]
+    G --> H[Data Visualization]
+    H --> I[Business Insights]
 ```
 
 ---
 
-## 🧹 Data Cleaning Process
+## 🧹 Data Cleaning & Preparation
 
-In the **Cleaned Data** sheet, the raw dataset was transformed into an analysis-ready table:
+The raw dataset was transformed into a structured and analysis-ready Excel table.
 
-- Converted the full data range into a **native Excel Table** for structured referencing and filtering
-- Made all column headers **bold** with a clean, professional header style
-- Adjusted **column widths** so every value is fully visible
-- Formatted the `Date` column using a proper `yyyy-mm-dd` date format
-- Formatted `Price per Unit` and `Total Amount` as **currency**
-- **Froze the top row** so headers stay visible while scrolling through 1,000 rows
-- Added a **Calculated Total** column (`Quantity × Price per Unit`) to cross-verify the data
+The following preprocessing steps were performed:
+
+- Imported the raw CSV dataset into Microsoft Excel.
+- Converted the dataset into a native Excel Table.
+- Standardized column headers and data formats.
+- Formatted transaction dates using `yyyy-mm-dd`.
+- Applied appropriate currency formatting to financial columns.
+- Adjusted column widths for improved readability.
+- Enabled sorting and filtering across all attributes.
+- Froze the header row for efficient dataset navigation.
+- Created a calculated transaction amount column.
+- Validated calculated amounts against recorded transaction values.
+
+### Calculated Transaction Amount
+
+```excel
+=[@Quantity]*[@[Price per Unit]]
+```
+
+This calculated field was used to independently verify the accuracy of recorded transaction amounts.
 
 ---
 
-## ✅ Data Quality Checks
+## ✅ Data Quality Validation
 
-A dedicated **Data Quality Check** sheet validates the dataset using live formulas:
+A dedicated **Data Quality Check** worksheet was created to evaluate dataset completeness, uniqueness, and consistency.
 
-| Check | Result |
-|---|---|
-| Blank cells in the dataset | ❌ None found |
-| Duplicate transactions (Transaction ID) | ❌ None found |
-| Invalid `Quantity` values (≤ 0) | ❌ None found |
-| Invalid `Price per Unit` values (≤ 0) | ❌ None found |
-| `Total Amount` = `Quantity × Price per Unit` for every row | ✅ Matches 100% |
+| Validation Check | Result | Status |
+|---|---|---|
+| Missing Values | 0 | ✅ Passed |
+| Duplicate Transaction IDs | 0 | ✅ Passed |
+| Invalid Quantity Values | 0 | ✅ Passed |
+| Invalid Unit Prices | 0 | ✅ Passed |
+| Transaction Amount Mismatches | 0 | ✅ Passed |
+| Transaction Amount Accuracy | 100% | ✅ Passed |
 
-An **Amount Check** column flags every row as `Correct` or `Check` using:
+### Transaction Validation Formula
 
 ```excel
 =IF([@[Calculated Total]]=[@[Total Amount]],"Correct","Check")
 ```
 
+The validation process confirmed that all recorded transaction amounts matched the independently calculated values.
+
 ---
 
-## 🧮 Basic Analysis
+## 📈 Exploratory Data Analysis
 
-Key metrics calculated using Excel formulas (`SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`):
+### 1. Revenue by Product Category
 
-| Metric | Value |
-|---|---|
-| 💰 Total Sales Amount | **$456,000.00** |
-| 📈 Average Sales Amount | **$456.00** |
-| 🔽 Minimum Sales Amount | **$25.00** |
-| 🔼 Maximum Sales Amount | **$2,000.00** |
-| 📦 Total Quantity Sold | **2,514 units** |
-| 🎂 Average Customer Age | **41.4 years** |
-| 🧒 Youngest Customer | **18 years** |
-| 👴 Oldest Customer | **64 years** |
-| 🧾 Total Transactions | **1,000** |
-| 🗂️ Unique Product Categories | **3** |
+| Product Category | Total Revenue | Revenue Contribution |
+|:---|---:|---:|
+| Electronics | $156,905 | 34.4% |
+| Clothing | $155,580 | 34.1% |
+| Beauty | $143,515 | 31.5% |
+| **Total** | **$456,000** | **100%** |
 
-**Category, Gender & Age Group breakdowns** (via `SUMIF`):
+Electronics generated the highest revenue, followed closely by Clothing. Revenue was relatively balanced across all three categories.
 
-<table>
-<tr>
-<td valign="top">
+### 2. Revenue by Customer Gender
 
-**Sales by Category**
+| Customer Segment | Total Revenue | Revenue Contribution |
+|:---|---:|---:|
+| Female | $232,840 | 51.1% |
+| Male | $223,160 | 48.9% |
+| **Total** | **$456,000** | **100%** |
 
-| Category | Total Sales |
-|---|---|
-| Electronics | $156,905 |
-| Clothing | $155,580 |
-| Beauty | $143,515 |
+Female customers contributed approximately $9,680 more in total revenue than male customers.
 
-</td>
-<td valign="top">
+### 3. Revenue by Age Group
 
-**Sales by Gender**
-
-| Gender | Total Sales |
-|---|---|
-| Female | $232,840 |
-| Male | $223,160 |
-
-</td>
-<td valign="top">
-
-**Bonus: Sales by Age Group**
-
-| Age Group | Total Sales |
-|---|---|
+| Customer Age Group | Total Revenue |
+|:---|---:|
 | Senior Adult | $193,880 |
 | Adult | $144,345 |
 | Young Adult | $84,550 |
 | Older Customer | $33,225 |
+| **Total** | **$456,000** |
 
-</td>
-</tr>
-</table>
+The Senior Adult segment contributed the largest share of revenue among the defined age groups.
 
----
+### 4. Transaction Analysis
 
-## 📊 Charts Created
-
-Three clean, business-ready charts were built in the **Charts** sheet:
-
-| Chart Type | Insight Visualized | Preview |
-|------------|--------------------|---------|
-| 📊 Bar Chart | Total Sales by Product Category | <img src="screenshots/sales-by-category-chart.jpeg" width="300"> |
-| 📈 Column Chart | Total Quantity Sold by Product Category | <img src="screenshots/quantity-by-category-chart.jpeg" width="300"> |
-| 🥧 Pie Chart | Total Sales by Gender | <img src="screenshots/sales-by-gender-chart.jpeg" width="300"> |
-
-Each chart includes a clear title, properly labeled axes and a clean, minimal design with no unnecessary colors or effects.
+| Metric | Value |
+|---|---:|
+| Average Transaction Value | $456 |
+| Maximum Transaction Value | $2,000 |
+| Minimum Transaction Value | $25 |
+| Average Units per Transaction | 2.51 |
+| Total Units Sold | 2,514 |
 
 ---
 
-## 🔽 Sorting & Filtering
+## 📊 Visualizations
 
-The **Cleaned Data** sheet was sorted and filtered to answer key business questions:
+Native Excel charts were developed to communicate sales performance and customer purchasing patterns.
 
-- 🏆 Identified the transaction with the **highest** and **lowest** total amount
-- 👗 Filtered transactions where `Product Category = Clothing`
-- 🚺 Filtered transactions where `Gender = Female`
-- 📦 Filtered transactions where `Quantity > 2`
-- ⬇️ Sorted the dataset from **highest to lowest** Total Amount
-- 🎂 Sorted the dataset from **youngest to oldest** customer
+### Sales by Product Category
 
-Screenshots of these filtered/sorted views are available in the `screenshots/` folder.
+<div align="center">
+
+<img src="screenshots/sales-by-category-chart.jpeg" width="750" alt="Sales by Product Category"/>
+
+</div>
+
+This visualization compares revenue generated across Electronics, Clothing, and Beauty.
+
+### Quantity Sold by Product Category
+
+<div align="center">
+
+<img src="screenshots/quantity-by-category-chart.jpeg" width="750" alt="Quantity Sold by Product Category"/>
+
+</div>
+
+This chart highlights differences in sales volume across product categories.
+
+### Sales by Customer Gender
+
+<div align="center">
+
+<img src="screenshots/sales-by-gender-chart.jpeg" width="650" alt="Sales by Customer Gender"/>
+
+</div>
+
+This visualization illustrates the revenue distribution between male and female customer segments.
 
 ---
 
-## 🔑 Key Insights
+## 🔍 Sorting & Filtering
 
-1. 📱 **Electronics** is the highest performing sales category, generating **$156,905** in total sales.
-2. 💄 **Beauty** is the lowest performing sales category, with **$143,515** in total sales.
-3. 🚺 **Female customers** generated slightly higher total sales (**$232,840**) than male customers (**$223,160**).
-4. 🎂 The average customer age is **41.4 years**, with customers ranging from **18 to 64 years old**.
-5. 📦 A total of **2,514 items** were sold across **1,000 transactions**.
-6. 💵 The highest single transaction was **$2,000**, while the lowest was just **$25**.
-7. ⚖️ Average spending per transaction (**$456**) shows fairly consistent purchase behavior across the customer base.
-8. 👨‍🦳 The **Senior Adult** age group (41–60 years) contributed the highest sales among all age segments.
+Sorting and filtering techniques were applied to investigate specific business questions and transaction-level patterns.
+
+- Identified the highest and lowest value transactions.
+- Filtered transactions belonging to the Clothing category.
+- Analyzed transactions made by female customers.
+- Filtered purchases containing more than two units.
+- Ranked transactions by total revenue.
+- Sorted customers according to age.
+
+These operations enabled targeted exploration of the dataset without modifying the original records.
+
+---
+
+## 💡 Business Insights
+
+### Product Category Performance
+
+Electronics emerged as the highest revenue-generating category, contributing **$156,905 (34.4%)** of total sales.
+
+Clothing followed closely with **$155,580 (34.1%)**, indicating relatively balanced revenue performance across the leading categories.
+
+### Customer Purchasing Patterns
+
+Female customers generated **51.1% of total revenue**, while male customers contributed **48.9%**.
+
+The relatively small difference suggests that both customer segments are important contributors to overall sales.
+
+### Customer Demographics
+
+Customers ranged from **18 to 64 years old**, with an average age of **41.4 years**.
+
+The Senior Adult segment generated the highest revenue at **$193,880**, representing a significant customer segment for further investigation.
+
+### Transaction Performance
+
+The business generated **$456,000 across 1,000 transactions**, resulting in an average transaction value of **$456**.
+
+Transaction values ranged between $25 and $2,000, highlighting variation in customer basket values.
+
+### Sales Volume
+
+A total of **2,514 units** were sold, with an average of approximately **2.51 units per transaction**.
+
+---
+
+## 📋 Business Recommendations
+
+Based on the descriptive findings, the following areas could be explored further:
+
+- Investigate demand, pricing, and profitability across Electronics and Clothing.
+- Examine potential opportunities to improve Beauty category sales.
+- Develop customer segmentation strategies based on purchasing behavior.
+- Explore targeted marketing campaigns for high-revenue customer segments.
+- Analyze product combinations to identify cross-selling opportunities.
+- Conduct monthly and seasonal trend analysis to support inventory planning.
+
+Additional information on profit margins, operating costs, promotions, and historical sales would be required to validate these recommendations.
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-week-1-retail-sales-excel-analysis/
+retail-sales-excel-analysis/
 │
 ├── dataset/
 │   └── retail_sales_dataset.csv
@@ -271,9 +338,9 @@ week-1-retail-sales-excel-analysis/
 │   ├── clothing-filter.png
 │   ├── female-filter.png
 │   ├── highest-sales-sort.png
-│   ├── sales-by-category-chart.png
-│   ├── quantity-by-category-chart.png
-│   └── sales-by-gender-chart.png
+│   ├── sales-by-category-chart.jpeg
+│   ├── quantity-by-category-chart.jpeg
+│   └── sales-by-gender-chart.jpeg
 │
 ├── README.md
 └── LICENSE
@@ -281,110 +348,111 @@ week-1-retail-sales-excel-analysis/
 
 ---
 
-## ⚙️ Installation / Usage
+## 📑 Workbook Structure
 
-No installation required — this is an Excel-based analysis project.
+| Worksheet | Purpose |
+|---|---|
+| Original Data | Preserves the original dataset |
+| Cleaned Data | Contains structured and formatted transaction data |
+| Dataset Understanding | Documents dataset attributes |
+| Data Quality Check | Validates accuracy and consistency |
+| Basic Analysis | Contains KPI calculations and summaries |
+| Sorting & Filtering Screenshots | Documents exploratory operations |
+| Charts | Contains sales visualizations |
+| Observations | Summarizes analytical findings |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Microsoft Excel
+- Git (optional)
+
+No additional libraries or software installations are required.
+
+### Clone the Repository
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/YasirAwan4831/week-1-retail-sales-excel-analysis.git
-
-# 2. Open the analysis file in Microsoft Excel
-cd week-1-retail-sales-excel-analysis/analysis
-start Retail_Sales_Excel_Analysis.xlsx
+git clone https://github.com/JomainaAhmed/retail-sales-excel-analysis.git
 ```
 
-Then explore the sheets in order: `Original Data → Cleaned Data → Dataset Understanding → Data Quality Check → Basic Analysis → Sorting & Filtering Screenshots → Charts → Observations`.
+### Navigate to the Project
+
+```bash
+cd retail-sales-excel-analysis
+```
+
+### Open the Excel Workbook
+
+Navigate to the `analysis/` directory and open:
+
+```text
+Retail_Sales_Excel_Analysis.xlsx
+```
+
+Explore the worksheets to review the complete data cleaning, validation, analysis, and visualization workflow.
 
 ---
 
-## 📚 Learning Outcomes
+## 🧠 Skills Demonstrated
 
-Through this task, I strengthened my practical skills in:
-
-- Structuring raw data into clean, analysis-ready Excel Tables
-- Writing formula-driven (non-hardcoded) calculations for accuracy and reusability
-- Validating data quality systematically rather than assuming clean data
-- Using `SUMIF`, `IF`, and lookup-style formulas for category-level analysis
-- Designing simple, readable, stakeholder-friendly charts
-- Translating raw numbers into clear, written business observations
-- Organizing and documenting a data project professionally on GitHub
-
----
-
-## 🚀 Future Improvements
-
-- 🔄 Automate the cleaning workflow using Power Query
-- 📊 Build an interactive Excel Dashboard with slicers
-- 🐍 Recreate the analysis in Python (Pandas) for comparison
-- 🗄️ Migrate the dataset into SQL for query-based analysis
-- 📈 Add trend analysis across the `Date` column (monthly/seasonal patterns)
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Quality Assurance
+- Microsoft Excel
+- Statistical Analysis
+- KPI Development
+- Conditional Aggregation
+- Customer Segmentation
+- Retail Sales Analysis
+- Data Visualization
+- Business Intelligence
+- Analytical Problem-Solving
+- Data Storytelling
+- Technical Documentation
 
 ---
 
-## 🙏 Acknowledgements
+## 🔭 Future Enhancements
 
-Special thanks to **Logic Stack** for designing a structured, hands-on Data Analyst Internship program that builds real-world Excel analytics skills from the ground up. This project is submitted as part of the **Week 1 Internship Task**.
-
----
-
-## 📄 License
-
-This repository is shared for educational and portfolio purposes only.
-
-The dataset and business context belong to the respective organization and are **not licensed for redistribution or commercial use**.
-
-The project structure and analysis approach may be referenced for learning purposes only.
-
-<br/>
+- [ ] Automate data cleaning using Power Query.
+- [ ] Develop an interactive Excel dashboard with slicers.
+- [ ] Perform advanced analysis using Pivot Tables.
+- [ ] Recreate the analytical workflow using Python and Pandas.
+- [ ] Implement SQL-based exploratory data analysis.
+- [ ] Develop a Power BI dashboard for interactive reporting.
+- [ ] Analyze monthly and seasonal sales trends.
+- [ ] Explore customer purchasing behavior and basket analysis.
+- [ ] Incorporate profitability metrics when cost data is available.
 
 ---
 
-## 👨‍💻 About the Developer
+## 👩‍💻 Author
 
-<br/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=20&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Muhammad+Yasir;Full+Stack+Web+Developer;Data+Analyst;AI+%26+Automation+Enthusiast;React+%7C+Node.js+%7C+MongoDB" />
+### Jomaina Hafiz Ahmed
 
-<br/>
+**Computer Science & Engineering Graduate**
 
-**Muhammad Yasir** is a **Full Stack Web Developer, Data Analyst and AI Automation Enthusiast** passionate about building scalable web applications, data-driven solutions, automation systems and modern software products with clean architecture and outstanding user experience.
+*Data Analytics | Artificial Intelligence | Machine Learning | Business Intelligence*
 
-<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-JomainaAhmed-181717?style=for-the-badge&logo=github)](https://github.com/JomainaAhmed)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YasirAwan4831)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasirawan4831)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white)](https://yasirawaninfo.vercel.app)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:my3154831409@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0D47A1?style=for-the-badge&logo=vercel)](https://jomaina-portfolio.vercel.app)
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=YasirAwan4831&style=for-the-badge&color=d4af37&label=PROFILE+VIEWS)
-
-<br/>
+</div>
 
 ---
 
-### ⭐ Support This Project
+<div align="center">
 
-Please consider giving this repository a **Star** if you found it helpful.
+⭐ If you found this project useful, consider starring the repository!
 
-<br/>
+*Transforming data into insights, and insights into informed decisions.*
 
-[![⭐ Star This Repository](https://img.shields.io/badge/⭐%20Star%20This%20Repository-FFD700?style=for-the-badge&logo=starship&logoColor=black)](https://github.com/YasirAwan4831)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:2196F3,100:0D47A1&height=100&section=footer" width="100%"/>
 
-<br/>
-
---------
-
-<p align="center">
-
-Crafted with precision and passion by <strong><a href="https://yasirawaninfo.vercel.app/" target="_blank">Muhammad Yasir</a></strong>
-
-
-
-Full Stack Web Developer • Data Analyst • AI & Automation Enthusiast • Open Source Contributor
-
-----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BBDEFB,25:64B5F6,50:2196F3,75:1976D2,100:0D47A1&height=180&section=footer&animation=fadeIn"/>
+</div>
