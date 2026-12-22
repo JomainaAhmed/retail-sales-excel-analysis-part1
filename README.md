@@ -330,7 +330,7 @@ retail-sales-excel-analysis/
 │   └── retail_sales_dataset.csv
 │
 ├── analysis/
-│   └── Retail_Sales_Excel_Analysis.xlsx
+│   └── Week1_Retail_Sales_Analysis.xlsx
 │
 ├── screenshots/
 │   ├── clothing-filter.png
@@ -340,8 +340,7 @@ retail-sales-excel-analysis/
 │   ├── quantity-by-category-chart.jpeg
 │   └── sales-by-gender-chart.jpeg
 │
-├── README.md
-└── LICENSE
+└── README.md
 ```
 
 ---
@@ -355,7 +354,7 @@ retail-sales-excel-analysis/
 | Dataset Understanding | Documents dataset attributes |
 | Data Quality Check | Validates accuracy and consistency |
 | Basic Analysis | Contains KPI calculations and summaries |
-| Sorting & Filtering Screenshots | Documents exploratory operations |
+| Sorting & Filtering Screenshot | Documents exploratory operations |
 | Charts | Contains sales visualizations |
 | Observations | Summarizes analytical findings |
 
@@ -387,7 +386,7 @@ cd retail-sales-excel-analysis
 Navigate to the `analysis/` directory and open:
 
 ```text
-Retail_Sales_Excel_Analysis.xlsx
+Week1_Retail_Sales_Analysis.xlsx
 ```
 
 Explore the worksheets to review the complete data cleaning, validation, analysis, and visualization workflow.
