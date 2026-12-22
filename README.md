@@ -31,8 +31,6 @@ The primary focus is on understanding revenue distribution, product category per
 
 | Project Details | Description |
 |---|---|
-| Project Type | Independent Data Analytics Project |
-| Domain | Retail & Business Analytics |
 | Primary Tool | Microsoft Excel |
 | Dataset Size | 1,000 Transactions |
 | Total Revenue Analyzed | $456,000 |
